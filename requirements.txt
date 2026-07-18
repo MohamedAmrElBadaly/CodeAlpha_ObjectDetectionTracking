@@ -1,0 +1,6 @@
+ultralytics>=8.4.63
+streamlit>=1.58.0,<2.0
+opencv-python>=4.10.0
+pandas>=2.2.0
+numpy>=2.0.0
+imageio-ffmpeg>=0.6.0
